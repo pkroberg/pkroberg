@@ -8,7 +8,7 @@ Currently at Colorado State University for B.S. Computer Science with Data Scien
 
 ---
 
-**Languages:** Python, JavaScript, Java, C  
+**Languages:** Python, JavaScript, Java, C, C++
 **Web:** React, Node, Vite, Tailwind  
 **Tools:** Linux, VS Code, Eclipse  
 
