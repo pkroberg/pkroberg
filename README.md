@@ -1,6 +1,6 @@
 ## Hey I'm Parker!
 
-Computer Science student building practical software and modern web apps.
+Computer Science student building practical software.
 
 📍 Fort Collins, CO  
 A.S. Computer Science at Front Range Community College  
