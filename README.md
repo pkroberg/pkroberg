@@ -4,7 +4,7 @@ Computer Science student building practical software.
 
 📍 Fort Collins, CO  
 A.S. Computer Science at Front Range Community College  
-Currently at Colorado State University for B.S. Computer Science with Data Science Minor
+Currently at Colorado State University for B.S. Computer Science
 
 ---
 
